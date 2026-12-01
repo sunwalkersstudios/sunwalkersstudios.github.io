@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sunwalkers Studios · NerdTales &amp; Robocat Run</title>
-    <meta name="description" content="Pixel-Welten aus Neo Retroville: Entdecke NerdTales und spiele die kostenlose Windows-Testdemo von Robocat Run.">
+    <title>Sunwalkers Studios · Spiele &amp; Sonnenkreis</title>
+    <meta name="description" content="Entdecke NerdTales, die kostenlose Testdemo von Robocat Run und Sonnenkreis: unsere naturverbundene Android-App mit Kalender, Journal und sanften Hörreisen.">
     
     <!-- FAVICON EINTRAG: Verwendet das vorhandene Logo als Icon -->
     <link rel="icon" type="image/png" href="SunwalkersStudiosLogo.png">
@@ -92,6 +92,14 @@
  .rcr-link.alt{background:transparent;color:#eff5fa;border:1px solid #7f91a5;box-shadow:none}.rcr-link:focus-visible{outline:3px solid #ffb733;outline-offset:5px}
  .rcr-announcement{display:inline-block;margin-top:26px;padding:14px 18px;border:1px solid #6be6d7;color:#6be6d7;font-size:11px;line-height:1.8;text-decoration:none}
  @media(max-width:460px){header nav{gap:2px!important;flex-wrap:wrap}header nav a{font-size:9px!important;padding:5px!important}}
+ .sk-home{max-width:1152px;margin:0 auto 5rem;padding:clamp(28px,5vw,60px);display:grid;grid-template-columns:1.3fr .7fr;gap:35px;align-items:center;background:#203d33;color:#f6f1e7;border:1px solid #a68e58;border-radius:20px;font-family:system-ui,sans-serif;overflow:hidden}
+ .sk-home .sk-label{font-size:13px;font-weight:600;letter-spacing:.13em;color:#dbc48b;text-transform:uppercase;line-height:1.7}
+ .sk-home h3{font:normal clamp(40px,6vw,65px)/1.1 Georgia,serif;margin:14px 0 24px}.sk-home p{font-size:18px;line-height:1.7;max-width:650px;margin:0 0 18px}.sk-home .sk-status{font-size:14px;color:#d4decd;margin-top:18px}
+ .sk-home a.sk-link{display:inline-flex;align-items:center;min-height:50px;padding:13px 22px;background:#e6d6ad;color:#203d33;border-radius:7px;text-decoration:none;font-size:16px;font-weight:700}.sk-home a.sk-link:hover{background:#f6f1e7}.sk-home a:focus-visible{outline:3px solid #fff;outline-offset:6px}
+ .sk-home img{display:block;width:100%;height:auto}.sk-nav{color:#d5dfbf!important}
+ @media(max-width:700px){.sk-home{grid-template-columns:1fr;gap:10px}.sk-home img{max-width:210px;margin:auto}.sk-home h3{font-size:43px}.sk-home p{font-size:17px}}
+ @media(max-width:460px){header nav{width:100%;justify-content:center;margin-top:14px}header nav a{font-size:10px!important;padding:7px!important}}
+ @media(max-width:460px){main>section:first-of-type h1{font-size:clamp(22px,6.5vw,30px)}.sk-home h3{font-size:34px}}
  </style></head>
 <body class="antialiased text-logo-text-light">
 
@@ -110,6 +118,7 @@
                 <a href="#studio" class="text-logo-text-light hover:text-logo-accent-orange text-xs sm:text-sm p-1 sm:p-2 transition duration-300">STUDIO</a>
                 <a href="#nerdtales" class="text-logo-text-light hover:text-logo-accent-orange text-xs sm:text-sm p-1 sm:p-2 transition duration-300">NERDTALES</a>
                 <a href="robocat-run/" class="text-logo-text-light hover:text-logo-accent-orange text-xs sm:text-sm p-1 sm:p-2 transition duration-300">ROBOCAT</a>
+                <a href="sonnenkreis/" class="sk-nav text-xs sm:text-sm p-1 sm:p-2">SONNENKREIS</a>
                 <a href="blog/" class="text-logo-text-light hover:text-logo-accent-orange text-xs sm:text-sm p-1 sm:p-2 transition duration-300">LAB</a>
             </nav>
         </div>
@@ -132,6 +141,10 @@
         </section>
 
         <div class="max-w-4xl mx-auto text-center -mt-12 mb-16"><a class="rcr-announcement" href="robocat-run/">NEU: ROBOCAT RUN · JETZT DIE DEMO SPIELEN →</a></div>
+        <section class="sk-home" aria-labelledby="sk-home-title">
+            <div><p class="sk-label">Ein neues Kapitel von SunwalkersStudios</p><h3 id="sk-home-title">Sonnenkreis.<br>Dein Jahr im Rhythmus der Natur.</h3><p>Ein Kalender im Sonnenjahr, ein privates Journal und sanfte Hörreisen. Sonnenkreis schafft einen ruhigen Ort für deine Verbindung zur Natur und zu dir selbst.</p><a class="sk-link" href="sonnenkreis/">Sonnenkreis entdecken</a><p class="sk-status">Deutschsprachige Android-App in Entwicklung · Interesse am kostenlosen Testkreis willkommen</p></div>
+            <img src="sonnenkreis/winter-botanical.png" width="1280" height="1280" loading="lazy" alt="Botanische Illustration mit Tannenzweigen, einem Zapfen und bereiften Hagebutten.">
+        </section>
         <!-- Sektion 1: Über Sunwalkers Studios -->
         <div id="studio" class="h-16"></div> <!-- Anker-Offset -->
         <section class="max-w-5xl mx-auto bg-logo-card-bg p-6 md:p-12 pixel-border ring-4 ring-logo-accent-orange shadow-logo-glow mb-16">
