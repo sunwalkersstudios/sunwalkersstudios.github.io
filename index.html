@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sunwalkers Studios · Spiele &amp; Sonnenkreis</title>
     <meta name="description" content="Entdecke NerdTales, die kostenlose Testdemo von Robocat Run und Sonnenkreis: unsere naturverbundene Android-App mit Kalender, Journal und sanften Hörreisen.">
-    
+
     <!-- FAVICON EINTRAG: Verwendet das vorhandene Logo als Icon -->
     <link rel="icon" type="image/png" href="SunwalkersStudiosLogo.png">
-    
+
     <!-- Lade Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Lade Pixel-Schriftart für den gesamten Text -->
@@ -19,14 +19,14 @@
             theme: {
                 extend: {
                     colors: {
-                        'logo-dark-bg': '#2A1A2A', 
-                        'logo-card-bg': '#402F40', 
+                        'logo-dark-bg': '#2A1A2A',
+                        'logo-card-bg': '#402F40',
                         'logo-accent-orange': '#FFB733',
-                        'logo-text-light': '#E8E0D2', 
+                        'logo-text-light': '#E8E0D2',
                     },
                     fontFamily: {
                         /* Setzt die Pixel-Schriftart als Standard für alles */
-                        pixel: ['"Press Start 2P"', 'cursive'], 
+                        pixel: ['"Press Start 2P"', 'cursive'],
                     },
                     boxShadow: {
                         'logo-glow': '0 0 8px #FFB733, 0 0 12px rgba(255, 183, 51, 0.5)',
@@ -39,10 +39,10 @@
     <style>
         /* Hintergrundmuster im Pixel-Stil und Schriftart-Definition */
         body {
-            background-color: #2A1A2A; 
+            background-color: #2A1A2A;
             /* Pixel-Raster im Hintergrund */
             background-image: linear-gradient(0deg, transparent 24%, #402F40 25%, #402F40 26%, transparent 27%, transparent 74%, #402F40 75%, #402F40 76%, transparent 77%, transparent), linear-gradient(90deg, transparent 24%, #402F40 25%, #402F40 26%, transparent 27%, transparent 74%, #402F40 75%, #402F40 76%, transparent 77%, transparent);
-            background-size: 50px 50px; 
+            background-size: 50px 50px;
             color: #E8E0D2;
             min-height: 100vh;
             font-family: 'Press Start 2P', cursive; /* Ganzer Body ist Pixel-Schrift */
@@ -68,7 +68,7 @@
             position: relative;
             border-radius: 0; /* Scharfe Kanten für den Bildschirm */
         }
-        
+
         /* Überschreibt die Listen-Styles der Pixel-Schrift, damit Listenpunkte sichtbar sind */
         .list-pixel {
             list-style-type: none; /* Entfernt native Bullets */
@@ -112,7 +112,7 @@
                 <img src="SunwalkersStudiosLogo.png" onerror="this.onerror=null; this.src='https://placehold.co/60x60/2A1A2A/FFB733?text=Logo';" alt="Sunwalkers Studios Logo" class="w-10 h-10 sm:w-12 sm:h-12">
                 <span class="text-base text-logo-accent-orange text-logo-glow hidden sm:block">SUNWALKERS</span>
             </a>
-            
+
             <!-- Navigation für mobile und Desktop -->
             <nav class="space-x-2 sm:space-x-4 flex">
                 <a href="#studio" class="text-logo-text-light hover:text-logo-accent-orange text-xs sm:text-sm p-1 sm:p-2 transition duration-300">STUDIO</a>
@@ -142,7 +142,7 @@
 
         <div class="max-w-4xl mx-auto text-center -mt-12 mb-16"><a class="rcr-announcement" href="robocat-run/">NEU: ROBOCAT RUN · JETZT DIE DEMO SPIELEN →</a></div>
         <section class="sk-home" aria-labelledby="sk-home-title">
-            <div><p class="sk-label">Ein neues Kapitel von SunwalkersStudios</p><h3 id="sk-home-title">Sonnenkreis.<br>Dein Jahr im Rhythmus der Natur.</h3><p>Ein Kalender im Sonnenjahr, ein privates Journal und sanfte Hörreisen. Sonnenkreis schafft einen ruhigen Ort für deine Verbindung zur Natur und zu dir selbst.</p><a class="sk-link" href="sonnenkreis/">Sonnenkreis entdecken</a><p class="sk-status">Deutschsprachige Android-App in Entwicklung · Interesse am kostenlosen Testkreis willkommen</p></div>
+            <div><p class="sk-label">Ein neues Kapitel von SunwalkersStudios</p><h3 id="sk-home-title">Sonnenkreis.<br>Dein Jahr im Rhythmus der Natur.</h3><p>Ein Kalender im Sonnenjahr, ein privates Journal und sanfte Hörreisen. Sonnenkreis schafft einen ruhigen Ort für deine Verbindung zur Natur und zu dir selbst.</p><a class="sk-link" href="sonnenkreis/">Sonnenkreis entdecken</a><p class="sk-status">Deutschsprachige Android-App in Entwicklung · Interesse am kostenlosen Testkreis willkommen</p><p class="sk-status">Stimme, Musik, Naturkulissen und Naturillustrationen sind KI-generiert.</p></div>
             <img src="sonnenkreis/winter-botanical.png" width="1280" height="1280" loading="lazy" alt="Botanische Illustration mit Tannenzweigen, einem Zapfen und bereiften Hagebutten.">
         </section>
         <!-- Sektion 1: Über Sunwalkers Studios -->
@@ -165,7 +165,7 @@
             <p class="text-sm text-logo-text-light opacity-80 mb-10">
                 Ein Point-and-Click-Adventure, in dem Marty mithilfe des ZeitLorean durch Pop-Culture-Sektoren reist, um die Vielfalt der Kultur zu bewahren.
             </p>
-            
+
             <!-- Core Loop Übersicht -->
             <div class="grid md:grid-cols-3 gap-4 sm:gap-6 text-center mb-12">
                 <div class="p-3 sm:p-4 bg-logo-card-bg pixel-border border-2 border-logo-accent-orange shadow-lg">
@@ -225,7 +225,7 @@
                     <p class="text-xs text-logo-text-light opacity-80">Die Übernatürliche Kamera.</p>
                 </div>
             </div>
-            
+
             <div class="mt-8 sm:mt-10 text-center">
                 <a href="#" class="inline-block px-6 py-3 text-xs sm:text-sm bg-logo-accent-orange text-logo-dark-bg shadow-logo-glow pixel-border hover:bg-logo-text-light transition duration-300 uppercase">
                     WISHLIST AUF STEAM (BALD VERFÜGBAR)
